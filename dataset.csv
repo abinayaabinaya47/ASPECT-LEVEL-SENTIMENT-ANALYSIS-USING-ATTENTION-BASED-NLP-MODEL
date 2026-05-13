@@ -1,0 +1,28 @@
+review,sentiment
+food is good,positive
+food was good,positive
+food is tasty,positive
+food is delicious,positive
+food is bad,negative
+food is not good,negative
+food is average,neutral
+,
+price is high,negative
+price is expensive,negative
+price is not affordable,negative
+price is cheap,positive
+,
+quantity is low,negative
+quantity is less,negative
+portion size is small,negative
+quantity is enough,positive
+,
+service is slow,negative
+service is good,positive
+staff is friendly,positive
+,
+ambience is nice,positive
+ambience is bad,negative
+,
+cleanliness is good,positive
+cleanliness is poor,negative
